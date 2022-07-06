@@ -20,10 +20,17 @@ Check the Remote Control tab under Settings to ensure that remote control is ena
 
 Finally, switch from Local to Remote in the top right of the screen. 
 
+You can now remove the pendant~
+
+Last note, make sure to also have the script you intend to run as the default program. This can be done by going to Installation -> Startup. Enable "Load default program" and choose the script. For the two options that appear below the program choice, choose "Di.Input".
 ## On the command line
 
 From the command line, you can now turn on/off the robot as well as play the external control script on the UR. A walkthrough of this would like this likes
 ```
 rosservice call /ur_hardware_interface/dashboard/power_on 
+
 rosservice call /ur_hardware_interface/dashboard/brake_release 
+
+rosservice call /ur_hardware_interface/dashboard/play 
 ```
+The commands above turn on the robot, releases the brakes and then plays the last script played on the system. Note, brake release also powers on the robot but for clarity power_on was included.

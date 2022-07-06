@@ -1,0 +1,1 @@
+Here are the following steps required to get rid of the Teach Pendant from the Universal Robots arms.
